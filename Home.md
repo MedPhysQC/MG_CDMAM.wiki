@@ -9,7 +9,7 @@ Released.
 
 ## Dependencies
 ### system
-To use precompiled cdcom executable, wine must be installed.
+To use the precompiled cdcom executable, wine must be installed.
 
 ### pip
 * numpy
