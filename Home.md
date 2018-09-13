@@ -1,5 +1,6 @@
 # QC MG CDMAM Module
-## Abstract
+
+## Summary
 This module analyses MG images of the CDMAM phantom. Analysis yields a prediction of the image quality for a human observer. The recommended use of the CDMAM phantom is to analyse a batch of images, and to report a average result. Here only single images are analysed. Note that only version 3.2 and 3.4 of CDMAM are supported. This module can use its own implementation of the CDMAM analysis, or use the precompiled cdcom executable from EUREF, version 1.5.2. 
 
 The results of the QC are strongly dependent on the acquisition protocol used.
@@ -8,10 +9,12 @@ The results of the QC are strongly dependent on the acquisition protocol used.
 Released.
 
 ## Dependencies
-### system
-To use the precompiled cdcom executable, wine must be installed.
+### Packages (apt/yum)
 
-### pip
+* wine (only when using the precompiled cdcom executable)
+
+### Packages (pip)
+
 * numpy
 * pydicom
 * scipy
